@@ -2,6 +2,6 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.asiainfo.modo</groupId>
     <artifactId>modo-git-helper</artifactId>
-    <version>1.0.0-plain</version>
+    <version>1.0.0</version>
     <packaging>jar</packaging>
 </project>

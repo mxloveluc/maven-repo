@@ -2,6 +2,6 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.asiainfo.modo</groupId>
     <artifactId>modo-platform-boot</artifactId>
-    <version>1.0.11-plain</version>
+    <version>1.0.11</version>
     <packaging>jar</packaging>
 </project>
